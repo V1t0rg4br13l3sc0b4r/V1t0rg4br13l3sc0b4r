@@ -129,7 +129,7 @@ Permissão negada: tecnologia proprietária da Pbotic Life. 🔒
 
 ### `$ ./livro_de_visitas`
 
-Diga oi para o robô: **[clique aqui](https://github.com/V1t0rg4briel/V1t0rg4briel/issues/new?title=ola-robo&body=S%C3%B3+clicar+em+Submit.)** e envie a issue. Ele responde e coloca seu nome aqui.
+Diga oi para o robô: **[clique aqui](https://github.com/V1t0rg4br13l3sc0b4r/V1t0rg4br13l3sc0b4r/issues/new?title=ola-robo&body=S%C3%B3+clicar+em+Submit.)** e envie a issue. Ele responde e coloca seu nome aqui.
 
 <!-- VISITANTES:INICIO -->
 _ninguém ainda, seja o primeiro_

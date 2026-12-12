@@ -3,7 +3,7 @@
 (cobertura boustrophedon), "acendendo" cada dia por onde passa.
 
 Uso:
-  GITHUB_TOKEN=... python3 scripts/sweep.py --login V1t0rg4briel --out assets/sweep.svg
+  GITHUB_TOKEN=... python3 scripts/sweep.py --login V1t0rg4br13l3sc0b4r --out assets/sweep.svg
   python3 scripts/sweep.py --demo --out assets/sweep.svg   # dados aleatórios, sem rede
 """
 import argparse
