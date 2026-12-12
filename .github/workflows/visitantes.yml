@@ -1,0 +1,36 @@
+name: livro-de-visitas
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: readme
+  cancel-in-progress: false
+jobs:
+  oi:
+    if: startsWith(github.event.issue.title, 'ola-robo')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Registrar visitante
+        env:
+          VISITANTE: ${{ github.event.issue.user.login }}
+        run: python3 scripts/visitors.py README.md
+      - name: Commit
+        env:
+          VISITANTE: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "vitor-os[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: visitante $VISITANTE"
+          git pull --rebase && git push
+      - name: Responder e fechar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body "[ OK ] Visitante registrado. Bip-bop! Obrigado pela visita, seu nome já está no meu perfil. 🤖"
+          gh issue close "$NUM" --repo "$GITHUB_REPOSITORY"

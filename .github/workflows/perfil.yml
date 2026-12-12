@@ -1,0 +1,28 @@
+name: atualizar-perfil
+on:
+  schedule:
+    - cron: "0 9 * * *"   # todo dia às 06:00 em Foz
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: readme
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Varredura do grafo de contribuições
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sweep.py --login "${{ github.repository_owner }}" --out assets/sweep.svg
+      - name: Céu de Foz (offline)
+        run: python3 scripts/sky.py README.md
+      - name: Commit
+        run: |
+          git config user.name "vitor-os[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/sweep.svg
+          git diff --cached --quiet || git commit -m "chore: atualiza céu de Foz e varredura"
+          git push
