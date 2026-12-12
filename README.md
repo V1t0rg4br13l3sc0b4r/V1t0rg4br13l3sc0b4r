@@ -4,8 +4,10 @@
 
 <p align="center">
 <a href="https://pboticlife.com"><img alt="Pbotic Life" src="https://img.shields.io/badge/Pbotic%20Life-site-0d1117?style=for-the-badge&logo=robotframework&logoColor=7ee787"></a>
-<a href="https://instagram.com/pietrarobo"><img alt="Instagram @pietrarobo" src="https://img.shields.io/badge/Instagram-@pietrarobo-0d1117?style=for-the-badge&logo=instagram&logoColor=ff7b72"></a>
-<!-- LinkedIn e Lattes entram aqui quando os links chegarem -->
+<a href="https://www.linkedin.com/in/vitor-gabriel-cagol-escobar-09399a385"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Vitor%20Escobar-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff"></a>
+<a href="https://lattes.cnpq.br/1599480529869757"><img alt="Currículo Lattes" src="https://img.shields.io/badge/Lattes-CNPq-0d1117?style=for-the-badge&logo=bookstack&logoColor=d2a8ff"></a>
+<a href="https://instagram.com/pietra_robot.official"><img alt="Instagram da PIETRA" src="https://img.shields.io/badge/Instagram-@pietra__robot.official-0d1117?style=for-the-badge&logo=instagram&logoColor=ff7b72"></a>
+<a href="https://www.youtube.com/@PietraRobot"><img alt="YouTube da PIETRA" src="https://img.shields.io/badge/YouTube-@PietraRobot-0d1117?style=for-the-badge&logo=youtube&logoColor=ff0000"></a>
 </p>
 
 ```text
@@ -26,7 +28,7 @@
 |---|---|---|
 | 🤖 | **[PIETRA](https://pboticlife.com)** | Robô social humanoide com IA local. Sou criador e CEO/CTO da **Pbotic Life** |
 | 🩺 | **[Sentinela VITA](https://sentinelavita.com)** | Triagem de saúde com IA que funciona offline. Sou CTO |
-| 💬 | **[Me Ampara](https://meampara.com)** | Sou CTO |
+| 💬 | **[Me Ampara](https://meampara.com)** | Sou CTO. Pitch no palco principal da Itaipu Binacional no Festival Iguassu Inova 2026 |
 | 🛰️ | **Robótica multiagente** | Iniciação científica no Grupo de Pesquisa em Robótica (GPR), Unioeste Foz / Itaipu Parquetec |
 | 🎓 | **TADS no IFPR** | Análise e Desenvolvimento de Sistemas, Campus Foz do Iguaçu |
 
@@ -83,12 +85,26 @@ $ ./ceu_de_foz --hoje   # 12/12/2026, calculado offline
 ### `$ cat conquistas.log`
 
 ```text
-[2025] ouro   · InnovaCities ............................ PIETRA
-[2025] bronze · BRICS América Latina e BRICS Malásia ..... PIETRA
-[2026] prata  · SVIIF 2026, Vale do Silício .............. PIETRA
-[2026] prata  · 2º BRICS América Latina .................. PIETRA
-[2026] bronze · BRICS Singapura e BRICS África do Sul .... PIETRA
-[2026] 1º     · PITACO UTFPR ............................. Sentinela VITA
+# 15 prêmios: 4 ouros · 4 pratas · 5 bronzes · 2 de excelência
+
+[2025] ouro       14º InnovaCities ........... int · PIETRA
+[2025] bronze     1º BRICS América Latina .... int · PIETRA
+[2025] bronze     BRICS e ASEAN, Malásia ..... int · PIETRA
+[2025] prata      PITACO UTFPR ............... nac · PIETRA
+[2026] bronze     BRICS e ASEAN, Singapura ... int · PIETRA
+[2026] prata      Invenções, Vale do Silício . int · PIETRA
+[2026] bronze     Invenções, Vale do Silício . int · Sentinela VITA
+[2026] excelência BRICS, China ............... int · PIETRA
+[2026] ouro       15º InnovaCities ........... int · Sentinela VITA
+[2026] ouro       2º BRICS América Latina .... int · Sentinela VITA
+[2026] prata      2º BRICS América Latina .... int · PIETRA
+[2026] excelência BRICS, Rússia .............. int · PIETRA
+[2026] ouro       PITACO UTFPR ............... nac · Sentinela VITA
+[2026] prata      PITACO UTFPR ............... nac · Me Ampara
+[2026] bronze     BRICS, África do Sul ....... int · PIETRA
+
+[2026] palco      Pitch para Caito Maia, Festival Iguassu Inova (Itaipu) · Me Ampara
+# int = internacional · nac = nacional
 ```
 
 <details>
@@ -122,13 +138,16 @@ _ninguém ainda, seja o primeiro_
 ### `$ ping vitor`
 
 ```text
-PING vitor (Foz do Iguaçu) 56 bytes de dados:
-  🌐 pboticlife.com
-  ✉️  contact@pboticlife.com
-  📷 instagram.com/pietrarobo
-  💼 LinkedIn: em breve
---- 0% de perda de pacotes ---
+PING vitor (Foz do Iguaçu) 56 bytes de dados: 5 respostas recebidas
 ```
+
+| | Instagram | YouTube | E-mail | Web |
+|---|---|---|---|---|
+| 🧑‍💻 **Vitor** | [@vitor.g4briel_esc0bar](https://instagram.com/vitor.g4briel_esc0bar) | | | [LinkedIn](https://www.linkedin.com/in/vitor-gabriel-cagol-escobar-09399a385) · [Lattes](https://lattes.cnpq.br/1599480529869757) · [Facebook](https://www.facebook.com/profile.php?id=100054725942847) |
+| 🏢 **Pbotic Life** | [@pbotic_life.official](https://instagram.com/pbotic_life.official) | [@PboticLifeOfficial](https://www.youtube.com/@PboticLifeOfficial) | contact@pboticlife.com | [pboticlife.com](https://pboticlife.com) |
+| 🤖 **PIETRA** | [@pietra_robot.official](https://instagram.com/pietra_robot.official) | [@PietraRobot](https://www.youtube.com/@PietraRobot) | | |
+| 🩺 **Sentinela VITA** | [@sentinela_vita.official](https://instagram.com/sentinela_vita.official) | [@SentinelaVITA](https://www.youtube.com/@SentinelaVITA) | contact@sentinelavita.com | [sentinelavita.com](https://sentinelavita.com) |
+| 💬 **Me Ampara** | [@app_meampara.official](https://instagram.com/app_meampara.official) | | contato@meampara.com | [meampara.com](https://meampara.com) |
 
 <sub>Aberto a trocar ideias e colaborar em robótica social, IA offline e projetos com impacto social.</sub>
 
