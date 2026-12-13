@@ -22,6 +22,23 @@
         ┘     └
 ```
 
+<p align="center"><img src="assets/idiomas.svg" alt="Bio do Vitor em oito idiomas, trocando a cada três segundos" width="720"></p>
+
+<details>
+<summary><code>$ locale -a | xargs -I{} bio --lang={}</code> (a bio em oito idiomas, em texto)</summary>
+
+| | Idioma | Bio |
+|---|---|---|
+| 🇧🇷 | Português | Robótica social e IA offline · CEO/CTO Pbotic Life · Pesquisador em robótica multiagente (Unioeste) · TADS IFPR · Foz do Iguaçu |
+| 🇬🇧 | English | Social robotics & offline AI · CEO/CTO Pbotic Life · Multi-robot systems researcher (Unioeste) · TADS IFPR · Foz do Iguaçu, Brazil |
+| 🇪🇸 | Español | Robótica social e IA offline · CEO/CTO Pbotic Life · Investigador en robótica multiagente (Unioeste) · TADS IFPR · Foz do Iguaçu, Brasil |
+| 🇮🇹 | Italiano | Robotica sociale e IA offline · CEO/CTO Pbotic Life · Ricercatore in robotica multi-agente (Unioeste) · TADS IFPR · Foz do Iguaçu, Brasile |
+| 🇩🇪 | Deutsch | Soziale Robotik & Offline-KI · CEO/CTO Pbotic Life · Forscher für Multi-Agenten-Robotik (Unioeste) · TADS IFPR · Foz do Iguaçu, Brasilien |
+| 🇫🇷 | Français | Robotique sociale et IA hors ligne · CEO/CTO Pbotic Life · Chercheur en robotique multi-agents (Unioeste) · TADS IFPR · Foz do Iguaçu, Brésil |
+| 🇲🇾 | Bahasa Melayu | Robotik sosial & AI luar talian · CEO/CTO Pbotic Life · Penyelidik robotik pelbagai agen (Unioeste) · TADS IFPR · Foz do Iguaçu, Brazil |
+| 🇨🇳 | 简体中文 | 社交机器人与离线AI · Pbotic Life 首席执行官兼首席技术官 · 多智能体机器人研究员（Unioeste）· TADS IFPR · 巴西伊瓜苏市 |
+</details>
+
 ### `$ ls ~/projetos`
 
 | | Projeto | O que é |

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" width="720" height="150" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">
+<title>Bio do Vitor em oito idiomas</title>
+<style>
+.tx{fill:#c9d1d9}.pr{fill:#7ee787}.dim{fill:#8b949e}.ac{fill:#79c0ff}
+.s{opacity:0;animation:s 24s linear infinite}
+@keyframes s{0%{opacity:0}1.00%{opacity:1}11.50%{opacity:1}12.50%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.s{animation:none}.s0{opacity:1}}
+</style>
+<rect width="720" height="150" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f56"/><circle cx="40" cy="18" r="6" fill="#ffbd2e"/><circle cx="60" cy="18" r="6" fill="#27c93f"/>
+<text x="360" y="23" text-anchor="middle" class="dim" font-size="12">vitor@foz: ~ · bio em 8 idiomas</text>
+<circle cx="304" cy="136" r="3" class="dim"/><circle cx="320" cy="136" r="3" class="dim"/><circle cx="336" cy="136" r="3" class="dim"/><circle cx="352" cy="136" r="3" class="dim"/><circle cx="368" cy="136" r="3" class="dim"/><circle cx="384" cy="136" r="3" class="dim"/><circle cx="400" cy="136" r="3" class="dim"/><circle cx="416" cy="136" r="3" class="dim"/>
+<g class="s s0" style="animation-delay:0s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=pt_BR.UTF-8 bio</tspan><tspan class="dim">   # Português</tspan></text>
+<text x="20" y="94" class="tx">Robótica social e IA offline · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Pesquisador em robótica multiagente (Unioeste) · TADS IFPR · Foz do Iguaçu</text>
+<circle cx="304" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s1" style="animation-delay:3s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=en_US.UTF-8 bio</tspan><tspan class="dim">   # English</tspan></text>
+<text x="20" y="94" class="tx">Social robotics &amp; offline AI · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Multi-robot systems researcher (Unioeste) · TADS IFPR · Foz do Iguaçu, Brazil</text>
+<circle cx="320" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s2" style="animation-delay:6s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=es_ES.UTF-8 bio</tspan><tspan class="dim">   # Español</tspan></text>
+<text x="20" y="94" class="tx">Robótica social e IA offline · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Investigador en robótica multiagente (Unioeste) · TADS IFPR · Foz do Iguaçu, Brasil</text>
+<circle cx="336" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s3" style="animation-delay:9s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=it_IT.UTF-8 bio</tspan><tspan class="dim">   # Italiano</tspan></text>
+<text x="20" y="94" class="tx">Robotica sociale e IA offline · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Ricercatore in robotica multi-agente (Unioeste) · TADS IFPR · Foz do Iguaçu, Brasile</text>
+<circle cx="352" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s4" style="animation-delay:12s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=de_DE.UTF-8 bio</tspan><tspan class="dim">   # Deutsch</tspan></text>
+<text x="20" y="94" class="tx">Soziale Robotik &amp; Offline-KI · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Forscher für Multi-Agenten-Robotik (Unioeste) · TADS IFPR · Foz do Iguaçu, Brasilien</text>
+<circle cx="368" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s5" style="animation-delay:15s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=fr_FR.UTF-8 bio</tspan><tspan class="dim">   # Français</tspan></text>
+<text x="20" y="94" class="tx">Robotique sociale et IA hors ligne · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Chercheur en robotique multi-agents (Unioeste) · TADS IFPR · Foz do Iguaçu, Brésil</text>
+<circle cx="384" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s6" style="animation-delay:18s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=ms_MY.UTF-8 bio</tspan><tspan class="dim">   # Bahasa Melayu</tspan></text>
+<text x="20" y="94" class="tx">Robotik sosial &amp; AI luar talian · CEO/CTO Pbotic Life ·</text>
+<text x="20" y="116" class="tx">Penyelidik robotik pelbagai agen (Unioeste) · TADS IFPR · Foz do Iguaçu, Brazil</text>
+<circle cx="400" cy="136" r="3.5" class="ac"/>
+</g>
+<g class="s s7" style="animation-delay:21s">
+<text x="20" y="62"><tspan class="pr">vitor@foz:~$</tspan><tspan class="tx"> LANG=zh_CN.UTF-8 bio</tspan><tspan class="dim">   # 简体中文</tspan></text>
+<text x="20" y="94" class="tx">社交机器人与离线AI · Pbotic Life 首席执行官兼首席技术官 ·</text>
+<text x="20" y="116" class="tx">多智能体机器人研究员（Unioeste）· TADS IFPR · 巴西伊瓜苏市</text>
+<circle cx="416" cy="136" r="3.5" class="ac"/>
+</g>
+</svg>
