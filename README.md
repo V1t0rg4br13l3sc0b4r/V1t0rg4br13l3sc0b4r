@@ -91,7 +91,7 @@ Um robô percorre meu grafo de contribuições em zigue-zague e acende cada dia 
 <!-- CEU:INICIO -->
 ```text
 $ ./ceu_de_foz --hoje   # 16/12/2026, calculado offline
-  🌓  Quarto crescente, 43% iluminada · próxima cheia em 24/12
+  🌓  Quarto crescente, 50% iluminada · próxima cheia em 24/12
   🌅  Sol nasce 05:42 · se põe 19:25 · 13.7 h de luz
   🔭  No céu esta noite: Órion, Plêiades e Aldebarã
 ```
