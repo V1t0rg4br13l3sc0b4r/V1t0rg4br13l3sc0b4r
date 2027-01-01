@@ -90,10 +90,10 @@ Um robô percorre meu grafo de contribuições em zigue-zague e acende cada dia 
 
 <!-- CEU:INICIO -->
 ```text
-$ ./ceu_de_foz --hoje   # 31/12/2026, calculado offline
-  🌗  Quarto minguante, 49% iluminada · próxima cheia em 22/01
-  🌅  Sol nasce 05:49 · se põe 19:31 · 13.7 h de luz
-  🔭  No céu esta noite: Órion, Plêiades e Aldebarã
+$ ./ceu_de_foz --hoje   # 01/01/2027, calculado offline
+  🌗  Quarto minguante, 38% iluminada · próxima cheia em 22/01
+  🌅  Sol nasce 05:50 · se põe 19:32 · 13.7 h de luz
+  🔭  No céu esta noite: Órion, Sirius e as Plêiades
 ```
 <!-- CEU:FIM -->
 
